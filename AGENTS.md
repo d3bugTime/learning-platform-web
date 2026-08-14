@@ -8,6 +8,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
+## Commits
+
+Never create commits, branches, tags, or push — only the user does that. Stage and leave changes ready, or just report them.
+
 ## Chat History Archiving
 
 At the end of every session (when the user indicates they are done — e.g. "bye", "done", "wrap up", "end session", "finish" — or as a wrap-up step), archive the session's Q&A automatically — but only the questions that involved **code fixes or learning about the codebase**. Skip configuration/setup topics and trivial questions (e.g. "should I ignore this?", "what's the short word?", or simple one-off requests); those aren't worth archiving.
